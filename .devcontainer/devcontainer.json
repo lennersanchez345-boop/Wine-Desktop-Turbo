@@ -1,6 +1,6 @@
 {
-  "name": "Windows 11 Ultra-Fast RDP",
-  "image": "mcr.microsoft.com/devcontainers/universal:latest",
+  "name": "Windows 11 RDP (Optimized)",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
   "features": {
     "ghcr.io/devcontainers/features/docker-in-docker:2": {
       "version": "latest"
@@ -26,7 +26,6 @@
       "onAutoForward": "notify"
     }
   },
-  "onCreateCommand": "sudo sh ./setup.sh --validate",
   "postCreateCommand": "nohup sudo sh ./setup.sh --run > setup.log 2>&1 &",
-  "remoteUser": "root"
+  "remoteUser": "vscode"
 }
