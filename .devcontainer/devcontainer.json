@@ -23,6 +23,6 @@
       "onAutoForward": "notify"
     }
   },
-  "postCreateCommand": "nohup sudo sh ./setup.sh --run > setup.log 2>&1 &",
+  "postCreateCommand": "sudo chmod +x ./setup.sh && nohup sudo ./setup.sh --run > setup.log 2>&1 &",
   "remoteUser": "vscode"
 }
