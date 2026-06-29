@@ -1,0 +1,28 @@
+{
+  "name": "Windows RDP Codespace",
+  "image": "mcr.microsoft.com/devcontainers/universal:latest",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+      "version": "latest"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-azuretools.vscode-docker"
+      ]
+    }
+  },
+  "portsAttributes": {
+    "3389": {
+      "label": "RDP Port",
+      "onAutoForward": "notify"
+    },
+    "8006": {
+      "label": "VNC Web Viewer",
+      "onAutoForward": "notify"
+    }
+  },
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y curl && curl -fsSL https://tailscale.com/install.sh | sh && sudo tailscale up --authkey=$TAILSCALE_AUTHKEY --hostname codespace-rdp && sudo sh ./setup.sh",
+  "remoteUser": "root"
+}
