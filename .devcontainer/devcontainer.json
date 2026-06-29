@@ -1,5 +1,5 @@
 {
-  "name": "Windows 11 RDP (Final Fix)",
+  "name": "Windows 11 Browser-Only (Ultra-Fast)",
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
   "features": {
     "ghcr.io/devcontainers/features/docker-in-docker:2": {
@@ -14,15 +14,11 @@
     }
   },
   "portsAttributes": {
-    "3389": {
-      "label": "RDP Port",
-      "onAutoForward": "notify"
-    },
     "8006": {
-      "label": "VNC Web Viewer",
-      "onAutoForward": "notify"
+      "label": "Windows 11 Desktop",
+      "onAutoForward": "openBrowser"
     }
   },
-  "postCreateCommand": "sudo chmod +x ./setup.sh && nohup sudo ./setup.sh --run > setup.log 2>&1 &",
+  "postCreateCommand": "sudo chmod +x ./setup.sh && sudo ./setup.sh --run",
   "remoteUser": "vscode"
 }
