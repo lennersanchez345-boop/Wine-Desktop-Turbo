@@ -1,25 +1,25 @@
-# 🚀 Windows 10 LTSC Cloud Browser
-### Edición de Alta Estabilidad para Trading (MT5) y Programación
+# 🚀 Windows 11 Cloud Browser (Restaurado)
+### Tu Escritorio en la Nube 100% Navegador - Instantáneo y Estable
 
-![Windows 10 LTSC Showcase](images/windows11_rdp.webp)
-
----
-
-## ❓ ¿Qué es este proyecto?
-Hemos actualizado el sistema a **Windows 10 LTSC (Long-Term Servicing Channel)**. Esta es la versión más ligera, estable y eficiente de Windows, diseñada para entornos donde el rendimiento y la fiabilidad son críticos. Es la opción ideal para **Trading (MetaTrader 5)**, desarrollo de software y experimentación técnica.
-
-## 🌟 ¿Por qué Windows 10 LTSC?
-*   **📉 Mínimo Consumo:** Sin aplicaciones innecesarias (bloatware) de Microsoft, dejando más recursos para tus herramientas.
-*   **🛡️ Máxima Estabilidad:** Diseñado para funcionar durante años sin errores ni actualizaciones forzadas.
-*   **⚡ Rapidez Extrema:** El inicio y la respuesta de las aplicaciones son notablemente más rápidos que en Windows 11.
-*   **📊 Ideal para Trading:** Entorno ultra-estable para ejecutar MetaTrader 5 y bots de trading sin interrupciones.
+![Windows 11 Showcase](images/windows11_rdp.webp)
 
 ---
 
-## 📖 Cómo empezar (Clean Rebuild)
+## 🛠️ Sistema Restaurado y Reparado
+Hemos revertido el sistema a la versión estable de **Windows 11** para solucionar los problemas de conectividad detectados. El puerto **8006** ha sido optimizado para cargar el escritorio de forma inmediata en tu navegador.
+
+## 🌟 Características Actuales
+*   **🚀 Cero Configuración:** Entrar y trabajar.
+*   **⚡ Máximo Rendimiento:** 6GB RAM y 4 CPUs dedicados al visor web.
+*   **💻 Acceso Directo:** Puerto 8006 configurado para apertura automática.
+*   **🔒 Estabilidad Garantizada:** Versión de Windows comprobada y funcional.
+
+---
+
+## 📖 Cómo empezar (Restauración Total)
 
 1.  **Lanzar:** Haz clic en el botón verde **Code** > pestaña **Codespaces** > **Create codespace on master**.
-2.  **Clean Rebuild:** Si ya tenías un Codespace, selecciona **"Full Rebuild Container"** para asegurar una instalación limpia de la versión LTSC.
+2.  **Full Rebuild:** Selecciona **"Full Rebuild Container"** para limpiar cualquier rastro de versiones anteriores y aplicar la reparación.
 3.  **Acceder:** El sistema abrirá automáticamente el puerto **8006** en tu navegador.
 
 ---
@@ -32,7 +32,7 @@ Hemos actualizado el sistema a **Windows 10 LTSC (Long-Term Servicing Channel)**
 ---
 
 ## ⭐ ¡Apoya el Proyecto!
-Si esta versión LTSC te ayuda en tu trading o desarrollo, **¡deja una estrella (Star) en este repositorio!** 🌟
+Si el sistema vuelve a funcionarte correctamente, **¡deja una estrella (Star) en este repositorio!** 🌟
 
 ---
-*Estabilidad industrial. Rendimiento superior.*
+*Funcionalidad prioritaria. Rendimiento garantizado.*
