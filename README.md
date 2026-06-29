@@ -3,49 +3,61 @@
 
 ![Windows 11 RDP Showcase](images/windows11_rdp.webp)
 
-Este repositorio proporciona una solución profesional para desplegar un entorno de **Windows 11 Pro** en la nube de forma casi instantánea utilizando **GitHub Codespaces** y **Tailscale**.
+## ❓ ¿Qué es este proyecto?
+Es una solución de infraestructura automatizada que despliega un entorno completo de **Windows 11 Pro** en la nube de GitHub. Utiliza contenedores Docker optimizados y una red VPN privada (Tailscale) para ofrecerte un escritorio remoto potente, seguro y gratuito en cuestión de segundos.
+
+## 💡 ¿Qué problemas resuelve?
+*   **Limitaciones de Hardware:** Si tu PC es lento, puedes usar este RDP que corre sobre servidores de alto rendimiento de GitHub.
+*   **Seguridad y Privacidad:** Proporciona un entorno aislado para navegar o probar software sin poner en riesgo tu equipo personal.
+*   **Acceso desde cualquier lugar:** Puedes entrar a tu Windows desde un móvil, tablet u otro PC con solo una conexión a internet.
+*   **Configuración Compleja:** Elimina la necesidad de instalar sistemas operativos manualmente; todo se hace con un solo clic.
+
+## 🎯 ¿Para qué sirve?
+*   **Desarrollo de Software:** Compila y prueba aplicaciones en un entorno Windows limpio.
+*   **Pruebas de Seguridad:** Ejecuta archivos sospechosos en un entorno controlado y desechable.
+*   **Navegación Anónima:** Usa una IP diferente y un navegador limpio para tus actividades.
+*   **Uso de Herramientas Windows:** Accede a programas que solo funcionan en Windows desde un Mac o Linux.
+
+## ⏳ ¿Cuánto dura activo?
+*   **Sesiones Activas:** GitHub Codespaces permite sesiones de larga duración mientras estés interactuando con él.
+*   **Auto-apagado:** Por defecto, si no hay actividad, el Codespace se detendrá tras **30 minutos** para ahorrar recursos, pero puedes reiniciarlo instantáneamente.
+*   **Persistencia:** Tus archivos y configuraciones se guardan. Aunque el RDP se detenga, al volver a entrar, todo estará tal como lo dejaste.
+*   **Límites Mensuales:** GitHub ofrece hasta **60 horas gratuitas al mes** (en el plan básico), lo cual es más que suficiente para la mayoría de tareas diarias.
 
 ---
 
-## 🌟 Características Principales
+## 🌟 Características Técnicas
 
-| Característica | Descripción |
+| Característica | Detalle |
 | :--- | :--- |
-| **🚀 Instantáneo** | Gracias a los **Prebuilds**, tu entorno está listo en segundos. |
-| **🤖 100% Automático** | Entrar y listo. Sin comandos manuales ni configuraciones complejas. |
-| **🔒 Seguro** | Conexión cifrada punto a punto mediante **Tailscale VPN**. |
-| **🌐 MagicDNS** | Accede por nombre (`codespace-rdp`) en lugar de direcciones IP. |
+| **🚀 Velocidad** | Listo en < 30 segundos gracias a Prebuilds. |
+| **🧠 Potencia** | Hasta 4 núcleos de CPU y 8GB de RAM. |
+| **🔒 Red** | Cifrado punto a punto con Tailscale. |
+| **🌐 Acceso** | RDP estándar y VNC vía Web. |
 
 ---
 
-## 📸 Vista Previa del Sistema
+## 📸 Vista Previa
 
-### 1. Entorno de Codespaces
-El motor que hace posible la magia. Un entorno de alto rendimiento con Docker integrado.
+### Entorno de Gestión (Codespaces)
 ![Codespaces View](images/codespaces_view.webp)
 
-### 2. Conexión Segura (Tailscale)
-Gestión de red profesional para que tu conexión sea privada y estable.
+### Red Privada (Tailscale)
 ![Tailscale View](images/tailscale_view.png)
 
 ---
 
 ## 🛠️ Configuración Rápida (Solo una vez)
 
-1.  **Tailscale Key:** Genera una clave en [Tailscale Auth Keys](https://login.tailscale.com/admin/settings/authkeys).
+1.  **Tailscale Key:** Obtén tu clave en [Tailscale Auth Keys](https://login.tailscale.com/admin/settings/authkeys).
 2.  **GitHub Secret:** En este repositorio, ve a **Settings** > **Secrets** > **Codespaces** y añade `TAILSCALE_AUTHKEY`.
 3.  **¡Lanzar!:** Haz clic en el botón verde **Code** > **Codespaces** > **Create codespace on master**.
 
 ---
 
-## 🚀 Cómo Conectarse
-
-Una vez que el Codespace esté activo:
-*   **Vía Web (VNC):** Abre el puerto `8006` en la pestaña "Ports".
-*   **Vía RDP:** Usa cualquier cliente (Microsoft Remote Desktop) con:
-    *   **Host:** `codespace-rdp` (con MagicDNS activo) o la IP de Tailscale.
-    *   **Usuario:** `admin`
-    *   **Contraseña:** `admin@123`
+## 🚀 Conexión
+*   **Vía Web:** Abre el puerto `8006` en la pestaña "Ports".
+*   **Vía RDP:** Usuario: `admin` | Contraseña: `admin@123` | Host: `codespace-rdp`
 
 ---
-*Desarrollado para máxima velocidad y simplicidad.*
+*Optimizado para máxima eficiencia y rendimiento.*
