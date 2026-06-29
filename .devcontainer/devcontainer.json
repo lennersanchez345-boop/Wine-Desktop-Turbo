@@ -1,5 +1,5 @@
 {
-  "name": "Windows 11 Browser-Only (Ultra-Fast)",
+  "name": "Windows 10 LTSC - High Stability (Trading & Dev)",
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
   "features": {
     "ghcr.io/devcontainers/features/docker-in-docker:2": {

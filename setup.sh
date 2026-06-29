@@ -1,22 +1,23 @@
 #!/bin/bash
 
-echo "🚀 Iniciando Windows 11 - Modo Navegador (Ultra-Rápido)..."
+echo "🚀 Iniciando Windows 10 LTSC - Máxima Estabilidad (Trading & Dev)..."
 
-# 1. Limpiar cualquier rastro previo
+# 1. Limpiar rastro previo y volumen de datos para asegurar Clean Rebuild de Windows
 sudo docker rm -f windows || true
+sudo docker volume rm windows_data || true
 
-# 2. Desplegar Windows 11 optimizado para el navegador
+# 2. Desplegar Windows 10 LTSC optimizado
 # Parámetros clave:
-# - NO_VNC_AUTH: Acceso directo sin login en el visor
-# - RAM/CPU: Máxima potencia asignada
-# - VIEWPORT: Ajustado para pantallas estándar de navegador
+# - VERSION: "ltsc" para la versión más ligera y estable.
+# - RAM/CPU: 6GB / 4 Cores para máximo rendimiento.
+# - NO_VNC_AUTH: Acceso directo vía navegador.
 sudo docker run -d \
     --name windows \
     --device=/dev/kvm \
     --device=/dev/net/tun \
     --cap-add NET_ADMIN \
     -p 8006:8006 \
-    -e VERSION="11" \
+    -e VERSION="ltsc" \
     -e RAM_SIZE="6G" \
     -e CPU_CORES="4" \
     -e USERNAME="admin" \
@@ -28,6 +29,5 @@ sudo docker run -d \
     --restart unless-stopped \
     dockurr/windows
 
-echo "✅ ¡Todo listo!"
-echo "👉 El escritorio de Windows se abrirá automáticamente en tu navegador."
-echo "👉 Si no se abre solo, ve a la pestaña 'Ports' y abre el puerto 8006."
+echo "✅ ¡Cambio a Windows 10 LTSC completado!"
+echo "👉 El sistema se está instalando de forma limpia. Espera un momento y abre el puerto 8006."
