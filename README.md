@@ -1,40 +1,51 @@
-# 🚀 Windows 11 Ultra-Fast RDP (GitHub Codespaces + Tailscale)
+# 🚀 Windows 11 Ultra-Fast RDP
+### Tu Escritorio en la Nube Instantáneo y Totalmente Automatizado
 
-Esta es una versión profesional y optimizada para desplegar un RDP de Windows 11 de alto rendimiento de forma casi instantánea.
+![Windows 11 RDP Showcase](images/windows11_rdp.webp)
 
-## 🌟 Mejoras Implementadas
-
-*   **GitHub Codespaces Prebuilds:** Configurado para que el entorno esté listo sin esperas.
-*   **Tailscale Official Feature:** Integración nativa y robusta para una conexión segura.
-*   **MagicDNS Ready:** Conéctate usando nombres de dominio en lugar de IPs.
-*   **Instalación Desatendida:** Windows 11 se configura solo, sin intervención manual.
-*   **Validación de Secretos:** El sistema te avisa si falta alguna configuración.
-
-## 🛠️ Configuración Rápida
-
-### 1. Preparar Tailscale (Solo una vez)
-1.  Genera una clave en [Tailscale Auth Keys](https://login.tailscale.com/admin/settings/authkeys).
-2.  **IMPORTANTE:** Habilita **MagicDNS** en tu [Panel de Tailscale](https://login.tailscale.com/admin/dns) para usar nombres de dominio.
-
-### 2. Configurar Secretos en GitHub
-1.  En este repositorio, ve a **Settings** > **Secrets and variables** > **Codespaces**.
-2.  Crea un secreto llamado `TAILSCALE_AUTHKEY` y pega tu clave.
-
-### 3. Activar Prebuilds (Recomendado)
-Para que el inicio sea instantáneo:
-1.  Ve a **Settings** > **Codespaces** > **Prebuild configurations**.
-2.  Haz clic en **Set up prebuild** y sigue los pasos para la rama `master`.
-
-## 🚀 Cómo Usar
-
-1.  Haz clic en el botón verde **Code** > **Codespaces** > **Create codespace on master**.
-2.  Espera unos segundos a que el entorno se levante.
-3.  **Conexión:**
-    *   **Vía Web:** Abre el puerto **8006** en la pestaña "Ports" para ver el proceso.
-    *   **Vía RDP:** Usa tu cliente favorito (Microsoft Remote Desktop) con:
-        *   **Host:** `codespace-rdp` (Si usas MagicDNS) o la IP de Tailscale.
-        *   **Usuario:** `admin`
-        *   **Contraseña:** `admin@123`
+Este repositorio proporciona una solución profesional para desplegar un entorno de **Windows 11 Pro** en la nube de forma casi instantánea utilizando **GitHub Codespaces** y **Tailscale**.
 
 ---
-*Desarrollado con optimizaciones avanzadas para máxima velocidad.*
+
+## 🌟 Características Principales
+
+| Característica | Descripción |
+| :--- | :--- |
+| **🚀 Instantáneo** | Gracias a los **Prebuilds**, tu entorno está listo en segundos. |
+| **🤖 100% Automático** | Entrar y listo. Sin comandos manuales ni configuraciones complejas. |
+| **🔒 Seguro** | Conexión cifrada punto a punto mediante **Tailscale VPN**. |
+| **🌐 MagicDNS** | Accede por nombre (`codespace-rdp`) en lugar de direcciones IP. |
+
+---
+
+## 📸 Vista Previa del Sistema
+
+### 1. Entorno de Codespaces
+El motor que hace posible la magia. Un entorno de alto rendimiento con Docker integrado.
+![Codespaces View](images/codespaces_view.webp)
+
+### 2. Conexión Segura (Tailscale)
+Gestión de red profesional para que tu conexión sea privada y estable.
+![Tailscale View](images/tailscale_view.png)
+
+---
+
+## 🛠️ Configuración Rápida (Solo una vez)
+
+1.  **Tailscale Key:** Genera una clave en [Tailscale Auth Keys](https://login.tailscale.com/admin/settings/authkeys).
+2.  **GitHub Secret:** En este repositorio, ve a **Settings** > **Secrets** > **Codespaces** y añade `TAILSCALE_AUTHKEY`.
+3.  **¡Lanzar!:** Haz clic en el botón verde **Code** > **Codespaces** > **Create codespace on master**.
+
+---
+
+## 🚀 Cómo Conectarse
+
+Una vez que el Codespace esté activo:
+*   **Vía Web (VNC):** Abre el puerto `8006` en la pestaña "Ports".
+*   **Vía RDP:** Usa cualquier cliente (Microsoft Remote Desktop) con:
+    *   **Host:** `codespace-rdp` (con MagicDNS activo) o la IP de Tailscale.
+    *   **Usuario:** `admin`
+    *   **Contraseña:** `admin@123`
+
+---
+*Desarrollado para máxima velocidad y simplicidad.*
