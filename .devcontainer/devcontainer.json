@@ -1,12 +1,9 @@
 {
-  "name": "Windows 11 RDP (Optimized)",
+  "name": "Windows 11 RDP (Final Fix)",
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
   "features": {
     "ghcr.io/devcontainers/features/docker-in-docker:2": {
       "version": "latest"
-    },
-    "ghcr.io/devcontainers/features/tailscale:1": {
-      "authKey": "${localEnv:TAILSCALE_AUTHKEY}"
     }
   },
   "customizations": {
