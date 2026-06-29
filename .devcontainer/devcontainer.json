@@ -23,6 +23,6 @@
       "onAutoForward": "notify"
     }
   },
-  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y curl && curl -fsSL https://tailscale.com/install.sh | sh && sudo tailscale up --authkey=$TAILSCALE_AUTHKEY --hostname codespace-rdp && sudo sh ./setup.sh",
+  "postCreateCommand": "nohup sudo sh ./setup.sh > setup.log 2>&1 &",
   "remoteUser": "root"
 }

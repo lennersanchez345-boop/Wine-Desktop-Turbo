@@ -18,31 +18,18 @@ Este repositorio proporciona una configuración automatizada para desplegar un e
 
 ## Configuración y Uso
 
-Sigue estos pasos para configurar y acceder a tu entorno RDP de Windows 11:
+Sigue estos pasos para tener tu RDP listo en segundos:
 
-### 1. Crear un Repositorio en GitHub
+### 1. Configurar el Secreto (Solo una vez)
+1.  Obtén tu clave en [Tailscale Auth Keys](https://login.tailscale.com/admin/settings/authkeys).
+2.  En este repositorio, ve a **Settings** > **Secrets and variables** > **Codespaces**.
+3.  Crea un secreto llamado `TAILSCALE_AUTHKEY` y pega tu clave.
 
-1.  Crea un nuevo repositorio **privado** en GitHub (por ejemplo, `windows-rdp-codespace`).
-2.  Clona este repositorio (`github-rdp-automation`) en tu máquina local.
-3.  Copia todos los archivos de este repositorio (`.devcontainer/`, `docker-compose.yml`, `setup.sh`, `README.md`) a tu nuevo repositorio de GitHub.
-4.  Haz un `commit` y `push` de los archivos a tu repositorio en GitHub.
-
-### 2. Configurar la Clave de Autenticación de Tailscale
-
-Para que Tailscale se configure automáticamente, necesitas una clave de autenticación:
-
-1.  Ve a tu panel de control de Tailscale (https://login.tailscale.com/admin/settings/authkeys).
-2.  Genera una nueva clave de autenticación reutilizable o efímera.
-3.  En tu repositorio de GitHub, ve a `Settings` > `Secrets and variables` > `Codespaces`.
-4.  Haz clic en `New repository secret`.
-5.  Nombra el secreto `TAILSCALE_AUTHKEY` y pega tu clave de autenticación de Tailscale como valor.
-
-### 3. Iniciar GitHub Codespaces
-
-1.  En tu repositorio de GitHub, haz clic en el botón `Code` y luego selecciona la pestaña `Codespaces`.
-2.  Haz clic en `Create codespace on main`.
-3.  GitHub Codespaces comenzará a aprovisionar el entorno. Esto puede tardar unos minutos, ya que instalará Docker-in-Docker, Tailscale y configurará el contenedor de Windows 11.
-4.  Durante el proceso, se te pedirá que autorices Tailscale. Sigue las instrucciones en la terminal del Codespace para autenticar tu máquina en tu red Tailscale.
+### 2. Iniciar y Usar
+1.  Haz clic en el botón verde **Code** > **Codespaces** > **Create codespace on master**.
+2.  **¡Listo!** Todo se descargará e instalará solo en segundo plano.
+3.  Puedes ver el proceso abriendo el puerto **8006** en la pestaña "Ports".
+4.  Conéctate por RDP usando la IP de Tailscale (Usuario: `admin`, Clave: `admin@123`).
 
 ### 4. Acceder al RDP de Windows 11
 
