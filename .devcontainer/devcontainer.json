@@ -1,9 +1,12 @@
 {
-  "name": "Windows RDP Codespace",
+  "name": "Windows 11 Ultra-Fast RDP",
   "image": "mcr.microsoft.com/devcontainers/universal:latest",
   "features": {
     "ghcr.io/devcontainers/features/docker-in-docker:2": {
       "version": "latest"
+    },
+    "ghcr.io/devcontainers/features/tailscale:1": {
+      "authKey": "${localEnv:TAILSCALE_AUTHKEY}"
     }
   },
   "customizations": {
@@ -23,6 +26,7 @@
       "onAutoForward": "notify"
     }
   },
-  "postCreateCommand": "nohup sudo sh ./setup.sh > setup.log 2>&1 &",
+  "onCreateCommand": "sudo sh ./setup.sh --validate",
+  "postCreateCommand": "nohup sudo sh ./setup.sh --run > setup.log 2>&1 &",
   "remoteUser": "root"
 }
