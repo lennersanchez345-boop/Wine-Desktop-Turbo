@@ -1,38 +1,35 @@
-# 🚀 Windows 11 Cloud Browser (Restaurado)
-### Tu Escritorio en la Nube 100% Navegador - Instantáneo y Estable
+# 🍷 Wine Cloud Desktop
+### Ejecuta Aplicaciones Windows (.exe) de forma Ultra-Ligera y Rápida
 
-![Windows 11 Showcase](images/windows11_rdp.webp)
-
----
-
-## 🛠️ Sistema Restaurado y Reparado
-Hemos revertido el sistema a la versión estable de **Windows 11** para solucionar los problemas de conectividad detectados. El puerto **8006** ha sido optimizado para cargar el escritorio de forma inmediata en tu navegador.
-
-## 🌟 Características Actuales
-*   **🚀 Cero Configuración:** Entrar y trabajar.
-*   **⚡ Máximo Rendimiento:** 6GB RAM y 4 CPUs dedicados al visor web.
-*   **💻 Acceso Directo:** Puerto 8006 configurado para apertura automática.
-*   **🔒 Estabilidad Garantizada:** Versión de Windows comprobada y funcional.
+Este proyecto ha sido transformado para usar **Wine** en lugar de una máquina virtual completa. Esto significa que es mucho más rápido, consume menos recursos y es ideal para ejecutar aplicaciones específicas de Windows directamente en tu navegador.
 
 ---
 
-## 📖 Cómo empezar (Restauración Total)
+## 🚀 Ventajas de Wine
+*   **⚡ Velocidad Instantánea:** Arranca en segundos.
+*   **🪶 Ultra-Ligero:** Consume una fracción de la RAM y CPU que requiere un Windows completo.
+*   **🌐 100% Navegador:** Acceso directo vía web sin necesidad de clientes RDP o VPNs.
+*   **📈 Ideal para MT5:** Perfecto para ejecutar MetaTrader 5 y herramientas de trading ligeras.
+
+---
+
+## 📖 Cómo empezar
 
 1.  **Lanzar:** Haz clic en el botón verde **Code** > pestaña **Codespaces** > **Create codespace on master**.
-2.  **Full Rebuild:** Selecciona **"Full Rebuild Container"** para limpiar cualquier rastro de versiones anteriores y aplicar la reparación.
-3.  **Acceder:** El sistema abrirá automáticamente el puerto **8006** en tu navegador.
+2.  **Acceder:** El sistema abrirá automáticamente el puerto **8080** en tu navegador.
+3.  **Instalar:** Descarga cualquier archivo `.exe` (como el instalador de MT5) dentro del escritorio y ejecútalo.
 
 ---
 
 ## 🛠️ Detalles del Sistema
-*   **CPU/RAM:** 4 Núcleos / 6GB RAM.
-*   **Usuario:** `admin` | **Contraseña:** `admin@123`
-*   **Acceso:** 100% Navegador (Puerto 8006).
+*   **Acceso:** Puerto 8080 (Visor Web).
+*   **Persistencia:** Tus aplicaciones y archivos se guardan en el volumen de datos.
+*   **Simplicidad:** Sin configuraciones complejas de Windows.
 
 ---
 
 ## ⭐ ¡Apoya el Proyecto!
-Si el sistema vuelve a funcionarte correctamente, **¡deja una estrella (Star) en este repositorio!** 🌟
+Si este enfoque ligero con Wine te gusta más, **¡deja una estrella (Star) en este repositorio!** 🌟
 
 ---
-*Funcionalidad prioritaria. Rendimiento garantizado.*
+*Máxima ligereza. Rendimiento puro.*

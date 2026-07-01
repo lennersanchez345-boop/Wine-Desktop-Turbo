@@ -1,5 +1,5 @@
 {
-  "name": "Windows 11 Cloud Browser (Restored)",
+  "name": "Wine Cloud Desktop (Ultra-Light)",
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
   "features": {
     "ghcr.io/devcontainers/features/docker-in-docker:2": {
@@ -13,10 +13,12 @@
       ]
     }
   },
+  "forwardPorts": [8080],
   "portsAttributes": {
-    "8006": {
-      "label": "Windows 11 Desktop",
-      "onAutoForward": "openBrowser"
+    "8080": {
+      "label": "Wine Desktop",
+      "onAutoForward": "openBrowser",
+      "visibility": "public"
     }
   },
   "postCreateCommand": "sudo chmod +x ./setup.sh && sudo ./setup.sh --run",
