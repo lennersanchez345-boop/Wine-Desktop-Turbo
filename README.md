@@ -1,35 +1,49 @@
-# 🍷 Wine Cloud Desktop
-### Ejecuta Aplicaciones Windows (.exe) de forma Ultra-Ligera y Rápida
+# 🍷 Wine Rápido
+### Tu Escritorio Cloud Ultra-Ligero para Aplicaciones Windows
 
-Este proyecto ha sido transformado para usar **Wine** en lugar de una máquina virtual completa. Esto significa que es mucho más rápido, consume menos recursos y es ideal para ejecutar aplicaciones específicas de Windows directamente en tu navegador.
+![Wine Desktop Showcase](images/wine_desktop.png)
 
----
-
-## 🚀 Ventajas de Wine
-*   **⚡ Velocidad Instantánea:** Arranca en segundos.
-*   **🪶 Ultra-Ligero:** Consume una fracción de la RAM y CPU que requiere un Windows completo.
-*   **🌐 100% Navegador:** Acceso directo vía web sin necesidad de clientes RDP o VPNs.
-*   **📈 Ideal para MT5:** Perfecto para ejecutar MetaTrader 5 y herramientas de trading ligeras.
+**Wine Rápido** es la solución definitiva para ejecutar programas de Windows (`.exe`) directamente en tu navegador con la máxima velocidad y el mínimo consumo de recursos. Olvida la lentitud de las máquinas virtuales completas; aquí todo es instantáneo.
 
 ---
 
-## 📖 Cómo empezar
+## 🌟 ¿Por qué elegir Wine Rápido?
+*   **⚡ Velocidad de Vértigo:** Sin el peso de un Windows completo, tus aplicaciones vuelan.
+*   **🪶 Consumo Mínimo:** Ideal para Codespaces, dejando toda la RAM libre para tus herramientas.
+*   **🌐 Acceso Directo:** Entra desde cualquier navegador sin instalar nada.
+*   **📊 Optimizado para Trading:** La mejor opción para ejecutar MetaTrader 5 sin lag.
+
+---
+
+## 📸 Vista Previa del Sistema
+
+### Escritorio Limpio y Funcional
+Un entorno de trabajo despejado y listo para la acción.
+![Wine Desktop](images/wine_apps.png)
+
+### Explorador de Archivos Nativo
+Gestiona tus instaladores y archivos `.exe` con facilidad.
+![Wine Explorer](images/wine_explorer.png)
+
+---
+
+## 📖 Guía de Inicio Rápido
 
 1.  **Lanzar:** Haz clic en el botón verde **Code** > pestaña **Codespaces** > **Create codespace on master**.
 2.  **Acceder:** El sistema abrirá automáticamente el puerto **8080** en tu navegador.
-3.  **Instalar:** Descarga cualquier archivo `.exe` (como el instalador de MT5) dentro del escritorio y ejecútalo.
+3.  **Ejecutar:** Descarga tu instalador `.exe` favorito y ejecútalo directamente.
 
 ---
 
-## 🛠️ Detalles del Sistema
-*   **Acceso:** Puerto 8080 (Visor Web).
-*   **Persistencia:** Tus aplicaciones y archivos se guardan en el volumen de datos.
-*   **Simplicidad:** Sin configuraciones complejas de Windows.
+## 🛠️ Detalles Técnicos
+*   **Puerto de Acceso:** 8080 (Web).
+*   **Base:** Ubuntu + Wine + noVNC.
+*   **Persistencia:** Tus datos se guardan automáticamente.
 
 ---
 
 ## ⭐ ¡Apoya el Proyecto!
-Si este enfoque ligero con Wine te gusta más, **¡deja una estrella (Star) en este repositorio!** 🌟
+Si **Wine Rápido** te ha servido, **¡deja una estrella (Star) en este repositorio!** 🌟
 
 ---
-*Máxima ligereza. Rendimiento puro.*
+*Máxima ligereza. Rendimiento puro. Wine Rápido.*
