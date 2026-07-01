@@ -37,6 +37,7 @@ Gestiona tus instaladores y archivos `.exe` con facilidad.
 
 ## 🛠️ Detalles Técnicos
 *   **Puerto de Acceso:** 8080 (Web).
+*   **Usuario:** `kasm_user` | **Contraseña:** `password`
 *   **Base:** Ubuntu + Wine + noVNC.
 *   **Persistencia:** Tus datos se guardan automáticamente.
 

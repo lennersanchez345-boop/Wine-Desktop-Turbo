@@ -1,22 +1,23 @@
 #!/bin/bash
 
-echo "🚀 Iniciando Wine Cloud Desktop (Modo Ultra-Ligero)..."
+echo "🚀 Iniciando Wine Rápido Turbo (Versión Kasm Pro)..."
 
-# 1. Limpiar cualquier rastro previo
+# 1. Limpiar rastro previo
 sudo docker rm -f wine-desktop || true
 
-# 2. Desplegar Wine Desktop optimizado
-# Usamos una imagen que incluye Wine + noVNC para acceso directo por navegador
-# Es mucho más rápida y consume menos recursos que un Windows completo
+# 2. Desplegar Wine mediante Kasm (Altamente estable para navegador)
+# - Puerto 6901 es el estándar de Kasm para acceso web (lo mapeamos al 8080)
+# - VNC_PW: Contraseña por defecto (password)
 sudo docker run -d \
     --name wine-desktop \
-    -p 8080:8080 \
-    -v wine_data:/home/wineuser \
-    -e DISPLAY_WIDTH=1280 \
-    -e DISPLAY_HEIGHT=720 \
+    -p 8080:6901 \
+    -e VNC_PW=password \
+    -e MALLOC_ARENA_MAX=1 \
+    --shm-size=512m \
     --restart unless-stopped \
-    scottyhardy/docker-remote-desktop
+    kasmweb/wine:1.14.0
 
-echo "✅ ¡Todo listo!"
-echo "👉 El escritorio con Wine se abrirá en el puerto 8080."
-echo "👉 Puedes instalar MetaTrader 5 o cualquier .exe directamente aquí."
+echo "✅ ¡Servicio iniciado!"
+echo "👉 Espera 15-20 segundos a que el sistema arranque totalmente."
+echo "👉 Acceso Web: Puerto 8080"
+echo "👉 Usuario: kasm_user | Contraseña: password"
