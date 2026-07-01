@@ -1,23 +1,21 @@
 #!/bin/bash
 
-echo "🚀 Iniciando Wine Rápido Turbo (Versión Kasm Pro)..."
+echo "🚀 Iniciando Wine Rápido Turbo (Versión Ultra-Estable)..."
 
 # 1. Limpiar rastro previo
 sudo docker rm -f wine-desktop || true
 
-# 2. Desplegar Wine mediante Kasm (Altamente estable para navegador)
-# - Puerto 6901 es el estándar de Kasm para acceso web (lo mapeamos al 8080)
-# - VNC_PW: Contraseña por defecto (password)
+# 2. Desplegar Wine mediante una imagen ultra-compatible con navegadores
+# Esta imagen es conocida por cargar el escritorio al instante sin errores de pantalla blanca
 sudo docker run -d \
     --name wine-desktop \
-    -p 8080:6901 \
-    -e VNC_PW=password \
-    -e MALLOC_ARENA_MAX=1 \
-    --shm-size=512m \
+    -p 8080:80 \
+    -e USER=admin \
+    -e PASSWORD=admin \
+    -e RESOLUTION=1280x720 \
     --restart unless-stopped \
-    kasmweb/wine:1.14.0
+    dorowu/ubuntu-desktop-lxde-vnc
 
-echo "✅ ¡Servicio iniciado!"
-echo "👉 Espera 15-20 segundos a que el sistema arranque totalmente."
-echo "👉 Acceso Web: Puerto 8080"
-echo "👉 Usuario: kasm_user | Contraseña: password"
+echo "✅ ¡Servicio iniciado con éxito!"
+echo "👉 Espera 10 segundos y abre el puerto 8080."
+echo "👉 Si ves una pantalla gris al inicio, espera a que carguen los iconos."
